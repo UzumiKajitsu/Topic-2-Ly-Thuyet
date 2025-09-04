@@ -183,14 +183,14 @@
     - `time=` độ trễ (round-trip time) từ máy nguồn đến đích và ngược lại.
 
 #### Hping3
-![alt text](image-2.png)
+![alt text](./image/image-2.png)
 - Giải thích
     - hping3 mặc định gửi gói TCP, không phải ICMP.
     - Server không phản hồi loại gói này → 100% packet loss.
     - round-trip = 0.0 ms vì không có phản hồi nào.
     - Không đồng nghĩa với server "chết", chỉ là server không phản hồi gói tin này.
 
-![alt text](image-1.png)   
+![alt text](./image/image-1.png)   
 - Giải thích
     - len: độ dài gói ICMP.
     - ip: địa chỉ IP đích phản hồi.
@@ -262,7 +262,7 @@
     ```bash
     sed -n '<n>p' file.txt
     ```
-![alt text](image-8.png)
+![alt text](./image/image-8.png)
 + Ghi nhiều dòng vào 1 file bằng EOF:
     ```bash
     cat <<EOF > file.txt
@@ -271,7 +271,7 @@
     line 3
     EOF
     ```
-![alt text](image-9.png)
+![alt text](./image/image-9.png)
 
 ### Echo Command:
 + Chèn thêm 1 dòng vào cuối file:
@@ -282,7 +282,7 @@
     ```bash
     echo "Content" > file.txt
     ```
-![alt text](image-10.png)
+![alt text](./image/image-10.png)
 
 ### Tail/Head Command:
 + Sự khác biệt giữa `tail` và `head`.
@@ -313,7 +313,7 @@
         - -i: ghi đè trực tiếp vào file.txt
 
 ### Traceroute/Tracert Command:
-![alt text](image-19.png)
+![alt text](./image/image-19.png)
 + Giải thích: Kết quả traceroute vietnix.vn cho thấy đường đi của gói tin từ máy khách đến server vietnix.vn (IP 103.90.224.90), với tối đa 30 hop và gói tin 60 bytes. Giải thích từng phần:
     - Hop 1: Là router/gateway tại mạng LAN, Thời gian hiển thị 3 lần đo round-trip time (ms) cho từng gói.
     - Hop 2: Hiển thị ISP hoặc router trung gian
@@ -369,7 +369,7 @@
     ```bash
     sort -k <column_number> file.txt
     ```
-![alt text](image-12.png)
+![alt text](./image/image-12.png)
 
 ### Uniq Command:
 + Lọc các dòng lặp lại.
@@ -380,7 +380,7 @@ uniq file.txt
 ```bash
 uniq -c file.txt
 ```
-![alt text](image-13.png)
+![alt text](./image/image-13.png)
 
 ### Wc Command:
 + Đếm số dòng:
@@ -391,7 +391,7 @@ uniq -c file.txt
     ```bash
     wc -m file.txt
     ```
-![alt text](image-11.png)
+![alt text](./image/image-11.png)
 
 ### Chmod, Chown, Chattr Command:
 + Phân quyền bằng số (octal) hoặc chữ (symbolic):
@@ -480,7 +480,7 @@ uniq -c file.txt
     echo "abcdef" | cut -c -<n>
     ```
 
-![alt text](image-7.png)
+![alt text](./image/image-7.png)
 
 ### Dig Command:
 + Kiểm tra record A, MX, NS:
@@ -550,9 +550,9 @@ uniq -c file.txt
     - Hard link và file gốc chia sẻ cùng inode, nên nếu file gốc bị xóa, dữ liệu vẫn tồn tại thông qua hard link.
 + Ví dụ về Sym Link và Hard Link.
 
-![alt text](image-18.png)
+![alt text](./image/image-18.png)
 
-![alt text](image-17.png)
+![alt text](./image/image-17.png)
 
 
 ### Ls Command:
@@ -568,7 +568,7 @@ uniq -c file.txt
 ```bash
     ls -a
 ```
-![alt text](image-14.png)
+![alt text](./image/image-14.png)
 
 ### Ps Command:
 + Show tiến trình: Hiển thị tất cả tiến trình đang chạy sử dụng lệnh:
@@ -588,7 +588,7 @@ uniq -c file.txt
         ```
 
 ### Top Command:
-![alt text](image-5.png)
+![alt text](./image/image-5.png)
 - Giải thích các thông số.
     - Phần trên cùng:
         + Load average: mức tải CPU trong 1, 5, 15 phút.
@@ -610,7 +610,7 @@ uniq -c file.txt
 ### Free Command:
 - Giải thích các thông số về RAM:
 
-    ![alt text](image-4.png)
+    ![alt text](./image/image-4.png)
     + total: tổng dung lượng RAM.
     + used: RAM đang được sử dụng.
     + free: RAM chưa dùng.
@@ -624,7 +624,7 @@ uniq -c file.txt
     ```bash
     df -h
     ```
-    ![alt text](image-3.png)
+    ![alt text](./image/image-3.png)
     - Filesystem: Tên của hệ thống file (vị trí lưu trữ dữ liệu trên ổ đĩa).
     - Size: Tổng dung lượng của hệ thống file.
     - Used: Dung lượng đã sử dụng.
